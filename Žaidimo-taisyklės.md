@@ -1,4 +1,4 @@
-### ** Žemėlapyje:**
+### Žemėlapyje:
 
 * Visi žaidėjai atsiranda atsitiktinai sugeneruotame žemėlapyje, tam tikroje vietoje.
 * Pagrindinis žaidimo tikslas yra pasiekti saugyklą, kurios vieta žemėlapyje yra nežinoma.
@@ -7,7 +7,7 @@
 * Žaidimas yra Free for All (kiekvienas už save).
 * Einant laukeliais yra tikimybė, jog žaidėjas bus užpultas priešų ir norėdamas judėti toliau turės juos įveikti.
 
-### ** Kovoje:**
+### Kovoje:
 
 * Kovą visuomet pradeda žaidėjas.
 * Žaidėjas gali pasirinkti kokią ataką jis nori inicijuoti: melee, ability, bėgti iš kovos.
