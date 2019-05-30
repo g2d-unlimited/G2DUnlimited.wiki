@@ -1,0 +1,2 @@
+Žaidimo idėja kilo kalbant apie stalo žaidimus bei apie tai kaip būtų įdomu sukurti savo stalo žaidimą tik naudojant kitokią koncepciją. Nuspremdėme daryti savotišką stalo žaidimą su JRPG turn based kovojimo sistemos elementais.
+Šiame žaidime žaidėjas ne tik strateguoja vaikščiodamas po žemėlapį ieškant "saugyklos", bet ir turi įveikti kelyje jį užpuolusius priešus, o tai priverčia žaidėją ieškoti kuo saugesnio kelio į saugyklą įvertinant riziką būti užpultam priešų. 
